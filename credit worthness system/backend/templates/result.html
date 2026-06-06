@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analysis Result</title>
+</head>
+<body>
+    <h2>Analysis Result</h2>
+
+    <p><b>Credit Score:</b> {{ credit_score }}</p>
+    <p><b>Income:</b> ₹{{ income }}</p>
+    <p><b>Existing Debt:</b> ₹{{ existing_debt }}</p>
+    <p><b>Debt-to-Income Ratio:</b> {{ dti }}</p>
+
+    <h3>{{ decision }}</h3>
+    <h4>Risk Level: {{ risk }}</h4>
+
+    <br>
+    <a href="/dashboard">← Back to Dashboard</a>
+</body>
+</html>
